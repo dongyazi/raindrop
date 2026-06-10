@@ -1,0 +1,61 @@
+.container {
+  /* 把整块内容放到页面中间，看起来更整齐。 */
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 24px;
+}
+
+.button-group {
+  /* 让按钮排成一行，点起来更方便。 */
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+button {
+  padding: 10px 24px;
+  font-size: 14px;
+  cursor: pointer;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+.canvas-wrapper {
+  /* 虚线框就是“画布展示区”，几个 canvas 都放在这里看。 */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+  border: 2px dashed #ccc;
+  border-radius: 8px;
+  padding: 20px;
+  background-color: #f9f9f9;
+}
+
+canvas {
+  /* 给画布加白底和边框，这样画了什么更容易看出来。 */
+  max-width: 100%;
+  max-height: 600px;
+  border: 1px solid #ddd;
+  background-color: white;
+}
